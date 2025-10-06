@@ -1,0 +1,200 @@
+
+
+// --------------------- Custom Classes ---------------------
+
+.slider {
+    position: relative;
+
+    &__content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 2;
+        text-align: center;
+        color: #fff;
+        padding: 20px;
+
+    }
+
+    &-slide {
+        position: relative;
+        height: 680px;
+    }
+}
+
+.sl-content {
+    width: 100%;
+
+    &__title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: bold;
+        font-size: 80px;
+        letter-spacing: 8px;
+    }
+
+    &__subtitle {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        letter-spacing: 6px;
+    }
+}
+
+
+
+
+// ------------------------- Default Classes ---------------------
+
+.slick-dots {
+    padding-left: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    
+
+    li {
+        &.slick-active {
+            button {
+                background-color: antiquewhite;
+            }
+        }
+    }
+
+    button {
+        font-size: 0;
+        background: #39575100;
+        border: 1px solid #ffddff;
+        width: 10px;
+        height: 10px;
+        padding: 0;
+        border-radius: 50%;
+        box-shadow: 0 0 6px 0px #4e6a6c;
+        cursor: pointer;
+    }
+}
+
+.slick-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    font-size: 0;
+    border: none;
+    background: #525c5d;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    &::before {
+        content: "<";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 30px;
+        color: #fff;
+    }
+
+
+}
+
+.slick-prev {
+    left: 30px;
+
+}
+
+.slick-next {
+    left: none;
+    right: 30px;
+
+    &::before {
+        content: ">";
+    }
+}
+
+
+// слайдер для NEWS
+
+.news_content.mySwiper {
+    display: block !important;
+    width: 100%;
+    overflow: hidden;
+
+}
+
+/* Стили для стрелок Swiper */
+.news_content .swiper-button-next,
+.news_content .swiper-button-prev {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10; 
+    width: 40px; 
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #ffffff !important; 
+    background-image: none !important;
+}
+
+.news_content .swiper-button-next::after,
+.news_content .swiper-button-prev::after {
+    content: '' !important; 
+    color: #ffffff !important; 
+    font-size: 16px !important;
+}
+.news_content .swiper-button-prev::after {
+    content: '❮' !important; 
+    line-height: 40px; 
+    display: block; 
+    text-align: center; 
+    position: relative;
+    left: -1px; 
+    color: #fff;
+}
+    
+.news_content .swiper-button-next::after {
+    content: '❯' !important; 
+    line-height: 40px;
+    display: block;
+    text-align: center;
+    position: relative;
+    left: 1px; 
+    color: #fff;
+}
+
+.news_content .swiper-button-prev {
+    left: 0;
+    transform: translate(-50px, -50%);
+}
+
+.news_content .swiper-button-next {
+    right: 0;
+    transform: translate(50px, -50%);  
+}
+
+.news_content .swiper-pagination {
+    position: relative;
+    margin-top: 30px;
+}
+
+.news_content .swiper-pagination-bullet {
+    background: transparent; 
+    border: 1px solid #fff; 
+    opacity: 1; 
+    width: 10px; 
+    height: 10px;
+    margin: 40px 20px 0 20px !important; 
+}
+
+.news_content .swiper-pagination-bullet-active {
+    background: #fff;
+    border: 1px solid #fff;
+}
+
